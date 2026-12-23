@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-12 21:13+0500\n"
+"POT-Creation-Date: 2026-12-13 16:27+0500\n"
 "PO-Revision-Date: 2026-11-12 22:51+0500\n"
 "Last-Translator:   <>\n"
 "Language-Team: Uzbek <uz@li.org>\n"
@@ -18,14 +18,261 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Translated-Using: django-rosetta 0.10.3\n"
 
-#: core/settings.py:145
+#: apps/accounts/apps.py:7
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: apps/accounts/choices.py:6
+msgid "I thought about it"
+msgstr "O‘ylab ko‘rdim"
+
+#: apps/accounts/choices.py:7
+msgid "The information was entered incorrectly"
+msgstr "Ma’lumot noto‘g‘ri kiritilgan"
+
+#: apps/accounts/choices.py:8
+msgid "They forced me"
+msgstr "Meni majbur qilishdi"
+
+#: apps/accounts/models.py:11
+msgid "Email"
+msgstr "Elektron pochta"
+
+#: apps/accounts/models.py:12
+msgid "Phone Number"
+msgstr "Telefon raqami"
+
+#: apps/accounts/models.py:13
+msgid "Bio"
+msgstr "Qisqacha ma’lumot"
+
+#: apps/accounts/models.py:14
+msgid "Profile Image"
+msgstr "Profil rasmi"
+
+#: apps/accounts/models.py:15
+msgid "Deleted Reason"
+msgstr "O‘chirish sababi"
+
+#: apps/accounts/models.py:23 apps/accounts/models.py:33
+#: apps/accounts/models.py:47 apps/accounts/models.py:70
+#: apps/courses/models.py:88 apps/courses/models.py:107
+msgid "User"
+msgstr "Foydalanuvchi"
+
+#: apps/accounts/models.py:24
+msgid "Users"
+msgstr "Foydalanuvchilar"
+
+#: apps/accounts/models.py:34
+msgid "Interest Name"
+msgstr "Qiziqish nomi"
+
+#: apps/accounts/models.py:37 apps/accounts/models.py:48
+msgid "Interest"
+msgstr "Qiziqish"
+
+#: apps/accounts/models.py:38
+msgid "Interests"
+msgstr "Qiziqishlar"
+
+#: apps/accounts/models.py:52
+msgid "User Interest"
+msgstr "Foydalanuvchi qiziqishi"
+
+#: apps/accounts/models.py:53
+msgid "User Interests"
+msgstr "Foydalanuvchi qiziqishlari"
+
+#: apps/accounts/models.py:63
+msgid "code"
+msgstr "kod"
+
+#: apps/accounts/models.py:64
+msgid "Description"
+msgstr "Tavsif"
+
+#: apps/accounts/models.py:65
+msgid "Discount percentage"
+msgstr "Chegirma foizi"
+
+#: apps/accounts/models.py:66
+msgid "Valid From"
+msgstr "Amal qilish boshlanishi"
+
+#: apps/accounts/models.py:67
+msgid "Valid To"
+msgstr "Amal qilish tugashi"
+
+#: apps/accounts/models.py:68
+msgid "Active"
+msgstr "Faol"
+
+#: apps/accounts/models.py:69
+msgid "Used"
+msgstr "Ishlatilgan"
+
+#: apps/accounts/models.py:74 apps/courses/models.py:35
+msgid "Promo Code"
+msgstr "Promokod"
+
+#: apps/accounts/models.py:75
+msgid "Promo Codes"
+msgstr "Promokodlar"
+
+#: apps/courses/apps.py:7 apps/courses/models.py:41
+msgid "Courses"
+msgstr "Kurslar"
+
+#: apps/courses/models.py:16
+msgid "Category Name"
+msgstr "Toifa nomi"
+
+#: apps/courses/models.py:19
+msgid "Category"
+msgstr "Toifa"
+
+#: apps/courses/models.py:20
+msgid "Categories"
+msgstr "Toifalar"
+
+#: apps/courses/models.py:29
+msgid "Course Title"
+msgstr "Kurs nomi"
+
+#: apps/courses/models.py:30
+msgid "Course Description"
+msgstr "Kurs tavsifi"
+
+#: apps/courses/models.py:31
+msgid "Author"
+msgstr "Muallif"
+
+#: apps/courses/models.py:32
+msgid "Course Image"
+msgstr "Kurs rasmi"
+
+#: apps/courses/models.py:33
+msgid "Course Price"
+msgstr "Kurs narxi"
+
+#: apps/courses/models.py:34
+msgid "Is Active"
+msgstr "Faolmi?"
+
+#: apps/courses/models.py:34
+msgid ""
+"If the course is active, we can see the field is True, and if the course is "
+"inactive, we can see the field is False."
+msgstr "Kurs faol bo‘lsa, bu maydon belgilangan bo‘ladi. Faol bo‘lmasa, belgi qo‘yilmaydi."
+
+#: apps/courses/models.py:36
+msgid "Course Category"
+msgstr "Kurs toifasi"
+
+#: apps/courses/models.py:40 apps/courses/models.py:52
+#: apps/courses/models.py:91 apps/courses/models.py:108
+msgid "Course"
+msgstr "Kurs"
+
+#: apps/courses/models.py:50
+msgid "Module Name"
+msgstr "Modul nomi"
+
+#: apps/courses/models.py:51
+msgid "Module Order"
+msgstr "Modul tartib raqami"
+
+#: apps/courses/models.py:53
+msgid "Module Description"
+msgstr "Modul tavsifi"
+
+#: apps/courses/models.py:56
+msgid "Module"
+msgstr "Modul"
+
+#: apps/courses/models.py:57
+msgid "Modules"
+msgstr "Modullar"
+
+#: apps/courses/models.py:70
+msgid "Video Title"
+msgstr "Video nomi"
+
+#: apps/courses/models.py:71
+msgid "Video File"
+msgstr "Video fayli"
+
+#: apps/courses/models.py:72 apps/courses/models.py:76
+msgid "Video Duration"
+msgstr "Video davomiyligi"
+
+#: apps/courses/models.py:73
+msgid "Video Order"
+msgstr "Video tartib raqami"
+
+#: apps/courses/models.py:74
+msgid "Video Status"
+msgstr "Video holati"
+
+#: apps/courses/models.py:74
+msgid ""
+"If the video is locked, we can see the filed is False, and if the video is "
+"unlocked, we can see the field is True."
+msgstr "Video qulflangan bo‘lsa, bu maydon belgilanmaydi. Video ochiq bo‘lsa, maydon belgilanadi."
+
+#: apps/courses/models.py:75
+msgid "Course Module"
+msgstr "Kurs moduli"
+
+#: apps/courses/models.py:79
+msgid "Video"
+msgstr "Video"
+
+#: apps/courses/models.py:80
+msgid "Videos"
+msgstr "Videolar"
+
+#: apps/courses/models.py:89 apps/courses/models.py:95
+msgid "Comment"
+msgstr "Izoh"
+
+#: apps/courses/models.py:90
+msgid "Review"
+msgstr "Sharh"
+
+#: apps/courses/models.py:96
+msgid "Comments"
+msgstr "Izohlar"
+
+#: apps/courses/models.py:105
+msgid "Certificate Name"
+msgstr "Sertifikat nomi"
+
+#: apps/courses/models.py:106
+msgid "Certificate Description"
+msgstr "Sertifikat tavsifi"
+
+#: apps/courses/models.py:109
+msgid "Certificate File"
+msgstr "Sertifikat fayli"
+
+#: apps/courses/models.py:112
+msgid "Certificate"
+msgstr "Sertifikat"
+
+#: apps/courses/models.py:113
+msgid "Certificates"
+msgstr "Sertifikatlar"
+
+#: core/settings.py:147
 msgid "O'zbekcha"
 msgstr "O'zbekcha"
 
-#: core/settings.py:146
+#: core/settings.py:148
 msgid "English"
 msgstr "Inglizcha"
 
-#: core/settings.py:147
+#: core/settings.py:149
 msgid "Русский"
 msgstr "Ruscha"

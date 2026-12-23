@@ -1,7 +1,11 @@
 from django.urls import path
+from drf_yasg import views
+
+from .views import CategoryListView
+
 
 app_name = 'courses'
 
 urlpatterns = [
-    # Hozircha bo'sh tursa ham bo'ladi, faqat urlpatterns ro'yxati bo'lishi shart!
+    path('categories/', CategoryListView.as_view(), name='category-list'),
 ]

@@ -10,7 +10,7 @@ class CategoryAdmin(admin.ModelAdmin):
 
 @admin.register(Course)
 class CourseAdmin(admin.ModelAdmin):
-    list_display = ('title', 'author', 'price', 'category', 'is_active', 'created_at')
+    list_display = ('title','author', 'category','price', 'is_active', 'created_at')
     list_filter = ('is_active', 'category', 'created_at')
     search_fields = ('title', 'description')
     list_editable = ('is_active', 'price')

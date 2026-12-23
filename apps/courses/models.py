@@ -31,7 +31,7 @@ class Course(BaseModel):
     author = models.ForeignKey(User, on_delete=models.CASCADE, related_name='authored_courses',verbose_name=_("Author"))
     image = models.ImageField(upload_to=media_upload_to, blank=True, null=True,verbose_name=_("Course Image"))
     price = models.DecimalField(max_digits=10, decimal_places=2,verbose_name=_("Course Price"))    
-    is_active = models.BooleanField(default=True,verbose_name=_("Course Status"))
+    is_active = models.BooleanField(default=True,verbose_name=_("Is Active"),help_text=_("If the course is active, we can see the field is True, and if the course is inactive, we can see the field is False."))
     promo_code = models.ForeignKey(PromoCode, on_delete=models.CASCADE, related_name='courses',verbose_name=_("Promo Code"), blank=True, null=True)
     category = models.ForeignKey(Category, on_delete=models.CASCADE, related_name='courses',verbose_name=_("Course Category"))
     

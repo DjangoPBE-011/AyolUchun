@@ -6,7 +6,7 @@
       "color": "blue-500",
       "lightColor": "blue-700",
       "folderNames": ["accounts"],
-      "rootFolderNames": ["apps"]
+      "rootFolderNames": ["accounts"]
     },
     {
       "name": "courses-app",
@@ -14,7 +14,15 @@
       "color": "amber-500",
       "lightColor": "amber-700",
       "folderNames": ["courses"],
-      "rootFolderNames": ["apps"]
+      "rootFolderNames": ["courses"]
+    },
+    {
+      "name": "management-app",
+      "base": "app",
+      "color": "red-600",
+      "lightColor": "red-700",
+      "folderNames": ["management"],
+      "rootFolderNames": ["management"]
     }
   ]
 }

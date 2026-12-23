@@ -30,3 +30,6 @@ msgstr "Английский"
 #: core/settings.py:147
 msgid "Русский"
 msgstr "Русский"
+
+msgid "View site"
+msgstr "Saytni ko‘rish"

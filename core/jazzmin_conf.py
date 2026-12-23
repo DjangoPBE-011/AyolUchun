@@ -3,7 +3,7 @@
 JAZZMIN_SETTINGS = {
     "site_title": "Ayol Uchun Admin",
     "site_header": "Ayol Uchun",
-    "site_brand": "AyolUchun",
+    "site_brand": "Ayol Uchun",
     "welcome_sign": "Ayol Uchun boshqaruv paneliga xush kelibsiz",
     "copyright": "Ayol Uchun",
 
@@ -56,3 +56,5 @@ JAZZMIN_SETTINGS = {
     "language_chooser": True,
     "usermenu_links": [],
 }
+
+

@@ -30,7 +30,7 @@ SECRET_KEY = os.getenv('SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.getenv('DEBUG') == 'True'
 
-ALLOWED_HOSTS = os.getenv(str("ALLOWED_HOSTS")).split(",")
+ALLOWED_HOSTS = []
 
 
 # Application definition
@@ -108,7 +108,7 @@ DATABASES = {
         'USER': os.getenv('USER'),
         'PASSWORD': os.getenv('PASSWORD'),
         'HOST': os.getenv('HOST', 'localhost'),
-        'PORT': int(os.getenv('PORT', 5432)),
+        'PORT': int(os.getenv('PORT', 5433)),
     }
 }
 
@@ -172,3 +172,28 @@ MEDIA_ROOT = BASE_DIR / 'media'
 AUTH_USER_MODEL = 'accounts.CustomUser'
 
 from .jazzmin_conf import JAZZMIN_SETTINGS #noqa
+
+REST_FRAMEWORK = {
+    'DEFAULT_AUTHENTICATION_CLASSES': ("core.authentication.SwaggerFriendlyJWTAuthentication",),
+    "DEFAULT_FILTER_BACKENDS": ("django_filters.rest_framework.DjangoFilterBackend",),
+    "DEFAULT_PERMISSION_CLASSES": ("rest_framework.permissions.IsAuthenticated",),
+}
+
+from .jwt_conf import _SIMPLE_JWT  # noqa
+
+
+SIMPLE_JWT = _SIMPLE_JWT
+
+
+SWAGGER_SETTINGS = {
+    "USE_SESSION_AUTH": False,
+    "PERSIST_AUTH": True,
+    "SECURITY_DEFINITIONS": {
+        "Bearer": {
+            "type": "apiKey",
+            "name": "Authorization",
+            "in": "header",
+            "description": "JWT authorization header. Example: `Bearer <access_token>`",
+        }
+    },
+}
